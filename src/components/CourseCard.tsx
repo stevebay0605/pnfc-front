@@ -40,7 +40,7 @@ export function CourseCard({ course }: CourseCardProps) {
 
   const formatPrice = (price?: number) => {
     if (!price) return "Gratuit"
-    return `${price.toLocaleString("fr-FR")} $`
+    return `${price.toLocaleString("fr-FR")} XAF`
   }
 
   return (

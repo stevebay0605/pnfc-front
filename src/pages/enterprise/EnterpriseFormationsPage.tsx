@@ -47,7 +47,7 @@ export default function EnterpriseFormationsPage() {
         setError(null);
 
         const [formationsRes, statsRes] = await Promise.allSettled([
-            axiosInstance.get('/formations'),
+          axiosInstance.get('/formations/entreprise'),
             axiosInstance.get('/formations/stats')
         ]);
 
@@ -91,7 +91,7 @@ export default function EnterpriseFormationsPage() {
       const nameMatch = (f.name || '').toLowerCase().includes(searchTerm.toLowerCase());
       const catMatch = (f.category || '').toLowerCase().includes(searchTerm.toLowerCase());
       
-      const currentStatus = (f.status || 'draft').toLowerCase();
+      const currentStatus = (f.status || 'published').toLowerCase();
       const statusMatch = filterStatus === 'all' || 
                           (filterStatus === 'published' && (currentStatus === 'published' || currentStatus === 'publié')) ||
                           (filterStatus === 'draft' && (currentStatus === 'draft' || currentStatus === 'brouillon'));
@@ -101,7 +101,7 @@ export default function EnterpriseFormationsPage() {
 
   // --- HELPER AFFICHAGE STATUT ---
   const getStatusBadge = (status?: string) => {
-    const safeStatus = (status || 'draft').toLowerCase();
+    const safeStatus = (status || 'published').toLowerCase();
 
     if (safeStatus === 'published' || safeStatus === 'publié') {
         return <span className="px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-700">Publié</span>;

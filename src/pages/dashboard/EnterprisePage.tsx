@@ -5,6 +5,7 @@ import { useAuth } from "../../hooks/useAuth"
 import { useDashboardStats, type DashboardStats } from "../../hooks/useDashboardStats"
 import { Header } from "../../components/Header"
 import { Footer } from "../../components/Footer"
+import React from "react"
 import {
   BookOpen,
   Users,

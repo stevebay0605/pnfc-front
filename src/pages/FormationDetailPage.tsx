@@ -478,7 +478,7 @@ function FormationDetailPage() {
                         href="mailto:support@pnfc.cd"
                         className="inline-flex items-center gap-2 text-[#0055A4] font-semibold hover:text-[#F58220] transition-colors"
                       >
-                        support@pnfc.cd
+                        support@pnfc.cg
                         <ChevronRight className="w-4 h-4" />
                       </a>
                     </div>

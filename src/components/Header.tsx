@@ -51,7 +51,7 @@ export function Header() {
       <div className="container flex items-center justify-between px-4 md:px-6 h-16 md:h-18">
         {/* Logo - Design amélioré */}
         <Link to="/homepage" className="flex items-center gap-1 group">
-          <img src="logo.png" alt="Logo" className="h-20 object-contain" />
+          <img src="/logo.png" alt="Logo" className="h-20 object-contain" />
           <div className="flex flex-col">
             <span className="text-lg font-bold tracking-tight text-slate-900 leading-none">PNFC</span>
             <span className="text-[10px] font-medium text-slate-500 leading-none hidden sm:block mt-0.5">
