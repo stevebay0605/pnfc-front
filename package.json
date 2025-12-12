@@ -8,7 +8,8 @@
     "dev": "vite",
     "lint": "eslint .",
     "preview": "vite preview",
-    "typecheck": "tsc --noEmit -p tsconfig.app.json"
+    "typecheck": "tsc --noEmit -p tsconfig.app.json",
+    "preinstall": "node preinstall.js"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.57.4",

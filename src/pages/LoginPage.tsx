@@ -5,8 +5,6 @@ import type React from "react"
 import { useState } from "react"
 import { useNavigate, Link } from "react-router-dom"
 import { useAuth } from "../hooks/useAuth"
-import { Header } from "../components/Header"
-import { Footer } from "../components/Footer"
 import { Mail, Lock, ArrowRight, Eye, EyeOff } from "lucide-react"
 import toast from "react-hot-toast"
 
@@ -54,7 +52,7 @@ export default function LoginPage() {
 
   return (
     <div className="min-h-screen flex flex-col bg-slate-50">
-      <Header />
+      
 
       <main className="flex-grow flex items-center justify-center px-4 py-12 md:py-16">
         <div className="w-full max-w-md">
@@ -174,7 +172,7 @@ export default function LoginPage() {
         </div>
       </main>
 
-      <Footer />
+  
     </div>
   )
 }

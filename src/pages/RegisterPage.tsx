@@ -6,8 +6,6 @@ import { useState, useEffect, useMemo } from "react"
 import { useNavigate, Link } from "react-router-dom"
 import { useAuth } from "../hooks/useAuth"
 import axiosInstance from "../api/axios"
-import { Header } from "../components/Header"
-import { Footer } from "../components/Footer"
 import { User, Building2, Mail, Lock, Phone, ArrowRight, ArrowLeft, Upload, Check } from "lucide-react"
 import toast from "react-hot-toast"
 
@@ -239,7 +237,7 @@ export default function RegisterPage() {
   if (viewState === "otp") {
     return (
       <div className="min-h-screen flex flex-col bg-slate-50">
-        <Header />
+        
         <main className="flex-grow flex items-center justify-center px-4 py-12">
           <div className="w-full max-w-md">
             <div className="bg-white rounded-2xl shadow-xl border border-slate-200 p-8 text-center">
@@ -275,14 +273,14 @@ export default function RegisterPage() {
             </div>
           </div>
         </main>
-        <Footer />
+        
       </div>
     )
   }
 
   return (
     <div className="min-h-screen flex flex-col bg-slate-50">
-      <Header />
+      
 
       <main className="flex-grow flex items-center justify-center px-4 py-12 md:py-16">
         <div
@@ -747,7 +745,6 @@ export default function RegisterPage() {
         </div>
       </main>
 
-      <Footer />
     </div>
   )
 }
